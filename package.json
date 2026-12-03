@@ -1,0 +1,7 @@
+{
+  "name": "cloth-seam-lab",
+  "version": "1.2.2",
+  "license": "MIT",
+  "main": "index.js",
+  "private": true
+}
